@@ -1,0 +1,43 @@
+{
+  "assumptions": {
+    "monthly_po_volume": 220,
+    "exception_rate_current": 0.2,
+    "exception_rate_future": 0.1,
+    "loaded_hourly_rate_usd": 55,
+    "fte_hours_per_month": 166.7,
+    "note": "Synthetic assumptions for a demonstration process blueprint; not real company data."
+  },
+  "cycle_time": {
+    "current_state_days": 7.83,
+    "future_state_days": 1.67,
+    "reduction_days": 6.16,
+    "reduction_pct": 0.787
+  },
+  "quality": {
+    "missing_info_rework_rate": {
+      "current": 0.15,
+      "future": 0.02
+    },
+    "manual_rekey_error_rate": {
+      "current": 0.08,
+      "future": 0.0
+    },
+    "supplier_confirmation_gap_rate": {
+      "current": 0.1,
+      "future": 0.0
+    }
+  },
+  "procurement_analyst_effort": {
+    "current_minutes_per_request": 54.0,
+    "future_minutes_per_request": 1.5,
+    "reduction_pct": 0.972,
+    "current_hours_per_month": 198.0,
+    "future_hours_per_month": 5.5,
+    "hours_saved_per_month": 192.5,
+    "fte_reallocated": 1.15
+  },
+  "cost_impact": {
+    "monthly_savings_usd": 10588.0,
+    "annual_savings_usd": 127050.0
+  }
+}
